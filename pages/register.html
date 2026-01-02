@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Register</title>
+</head>
+<body>
+   <div class="register d-flex justify-content-center align-content-center">
+        <button onclick="toggleRotation();toogleMode()" id="box" class="toogle__icon btn">
+            <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <div class="register__card d-flex justify-content-start flex-column align-content-center mx-auto p-2 ">
+            <div class="register__header text-center w-100 pt-3">
+                <h2 class="mb-3">Sign up</h2>
+                <p class="mb-3">Please Enter your details to Register.</p>
+                <div class="social__btn d-flex justify-content-between align-content-center gap-1">
+                    <div class="btn btn__google"><img src="../assets/img/googlelogo.svg" alt=""> Google</div>
+                    <div class="btn btn__Apple"><i class="fa-brands fa-apple"></i> Apple</div>
+                </div>
+                <div class="d-flex justify-content-between align-content-center w-100">
+                    <hr class="socila-hr d-inline-block">
+                    <p class="social_hr ">or</p>
+                    <hr class="socila-hr d-inline-block">
+                </div>
+            </div>
+            <div class="register__form ">
+                <form action="home.html" method="GET">
+                    <div class="register__layout d-flex flex-column justify-content-between align-content-center  gap-0 ">
+                        <div class="c d-flex flex-column justify-content-start align-content-start w-100">
+                        
+                        <div class="input__form">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="" id="name" required placeholder="Enter your name">
+                            <div class="error_paceholder">
+                                <p></p>
+                            </div>
+                        </div>
+
+
+                        <div class="input__form">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="" id="email" required placeholder="Enter your email">
+                            <div class="error_paceholder">
+                                <p></p>
+                            </div>
+                        </div>
+
+                        <!-- <div class="input__form">
+                            <label for="gender" class="form-label">Gender</label>
+                            <div class="gender__opt w-50 mt-3 d-flex flex-row justify-content-around align-content-center gap-3">
+                                
+                                <div class="d-flex w-auto gap-2 justify-content-around align-items-center ">
+                                    <label for="male">Male</label>
+                                    <input type="radio" name="gender" id="male" value="m">
+                                </div>
+                                <div class="d-flex w-auto gap-2 justify-content-around align-items-center ">
+                                    <label for="female">Female</label>
+                                    <input type="radio" name="gender" id="female" value="f">
+                                </div>
+                            </div>
+                            <div class="error_paceholder">
+                                <p></p>
+                            </div>
+                        </div> -->
+                        
+                        </div>
+
+                        <div class="c d-flex flex-column justify-content-start align-content-start w-100">
+                        <div class="input__form ">
+                            <label for="password"  class="form-label">Password</label>
+                            <input type="password" class=" " required id="password" placeholder="Enter your password">
+                            
+                        </div>
+                        <div class="password__validateion">
+                            <ul id="PassValidationList" class="validation__list my-2 p-0">
+                                <li id="length" class=""><i class="fa-solid fa-">-</i> At least 8 characters</li>
+                                <li id="uppercase" class=""><i class="fa-solid fa-">-</i> An uppercase letter</li>
+                                <li id="number" class=""><i class="fa-solid fa-">-</i> A number</li>
+                            </ul>
+                        </div>
+                        <div class="input__form">
+                            <label for="confirm_password" class="form-label">Confirm Password</label>
+                            <input type="password" class=" " required id="confirm_password" placeholder="Confirm your password">
+                            <div class="error_paceholder ">
+                                <p></p>
+                            </div>
+                        </div>
+
+                        </div>
+                    
+                    </div>
+                    
+                    <button type="submit" class="btn btn__primary w-100"><span>Register</span></button>
+                    <p class="text-center my-3">Already Have an account? <a href="login.html">LogIn</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>

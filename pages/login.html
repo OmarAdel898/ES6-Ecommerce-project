@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Login</title>
+</head>
+<body>
+    
+    <div class="login d-flex justify-content-center align-content-center">
+        <button onclick="toggleRotation();toogleMode()" id="box" class="toogle__icon btn">
+            <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <div class="login__card d-flex justify-content-start flex-column align-content-center mx-auto p-2 ">
+            <div class="login__header text-center w-100 py-3">
+                <h2 class="mb-3">Login</h2>
+                <p class="mb-3">Please Enter your details to login.</p>
+                <div class="social__btn d-flex justify-content-evenly align-content-center gap-1">
+                    <div class="btn btn__google"><img src="../assets/img/googlelogo.svg" alt=""> Google</div>
+                    <div class="btn btn__Apple"><i class="fa-brands fa-apple"></i> Apple</div>
+                </div>
+                <div class="d-flex justify-content-between align-content-center w-100 mt-3">
+                    <hr class="socila-hr d-inline-block">
+                    <p class="social_hr ">or</p>
+                    <hr class="socila-hr d-inline-block">
+                </div>
+            </div>
+            <div class="login__form  w-100 px-5 py-3">
+                <form action="home.html" method="GET">
+                    <div class="mb-3 input__form">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="" id="email" placeholder="Enter your email">
+                    </div>
+                    <div class="mb-3 input__form">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" class=" " id="password" placeholder="Enter your password">
+                    </div>
+                    <div class="mb-3 form-check d-flex justify-content-between align-content-center">
+                        <div>
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Remember Me</label>
+                        </div>
+                        <a href="">Forgot Password</a>
+                    </div>
+                    <button type="submit" class="btn btn__primary w-100"><span>Login</span></button>
+                    <p class="text-center my-3">Dont have an account Yet ? <a href="register.html">Sign Up</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
